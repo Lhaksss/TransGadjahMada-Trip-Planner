@@ -15,5 +15,4 @@ Attatchments:
 4. Link video penjelasan: https://drive.google.com/drive/folders/11tX5YTqPvl7zfWg7RBuO9kAJvF3QEg8y?usp=share_link
 
 Data Source:
-TransGama (TayoGama) Route: https://dppa.ugm.ac.id/bus-listrik-trans-gajah-mada-sebagai-alternatif-transportasi-masal-yang-ramah-lingkungan/
-
+TransGama (TayoGama) Route: https://www.instagram.com/p/DRJAtGlGDV6/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
