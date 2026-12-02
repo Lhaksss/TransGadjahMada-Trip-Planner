@@ -6,7 +6,7 @@ Members:
 2. Jacen Putra Bourdeau (581565)
 3. Lhaksmana Arya Wibawa (584669)
 4. Faikar Rasyid (584818)
-5. Ahmad Khoirul Widan ()
+5. Ahmad Khoirul Widan (588619)
 
 Attatchments:
 1. PPT Presentasi Kelompok 7
